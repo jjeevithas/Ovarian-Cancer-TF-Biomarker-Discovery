@@ -1,0 +1,9 @@
+{
+  "source": "REAL GSE9891 (NCBI GEO, GPL570)",
+  "n_samples": 285,
+  "n_genes": 20562,
+  "class_counts": {
+    "Malignant": 267,
+    "LMP": 18
+  }
+}

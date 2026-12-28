@@ -1,0 +1,11 @@
+TF,pubmed_hits,evidence,top_pmids,query_status
+CENPA,8,literature-supported,39305503;35940943;35934260;35173547;35116705,ok
+MYNN,2,literature-supported,20386695;17409414,ok
+ZNF516,0,potentially-novel,,ok
+E2F8,5,literature-supported,37635486;32823614;31493442;29341117;17341621,ok
+HLF,3,literature-supported,38867107;37709768;30194340,ok
+STAT1,101,literature-supported,42835994;42605287;42522126;42186004;42094069,ok
+PEG3,10,literature-supported,38509903;37001595;35276697;30569721;24132919,ok
+ZNF93,2,literature-supported,32509065;19742314,ok
+PGR,65,literature-supported,42491202;42066461;41392465;40419811;38970978,ok
+ZNF474,0,potentially-novel,,ok

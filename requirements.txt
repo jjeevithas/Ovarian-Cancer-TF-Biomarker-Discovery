@@ -1,0 +1,28 @@
+# Ovarian-Cancer Transcription-Factor Biomarker Discovery — Python dependencies
+# Tested with Python 3.10 in a virtual environment.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+seaborn==0.13.2
+networkx==3.4.2
+joblib==1.5.3
+tqdm==4.69.0
+requests==2.34.2
+biopython==1.87
+ctgan==0.12.1
+python-docx==1.2.0
+reportlab==5.0.0
+
+# ---- Interactive web app (Streamlit UI + interactive network) ----
+streamlit>=1.30
+pyvis>=0.3.2
+
+# ---- GPU acceleration (CTGAN, PyTorch DNN, XGBoost GRN) ----
+# CUDA 12.4 build of PyTorch — install from the PyTorch index:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+# For a CPU-only machine, plain `pip install torch` also works (auto CPU fallback).
+torch==2.6.0
+xgboost>=2.0
+

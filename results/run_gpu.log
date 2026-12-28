@@ -1,0 +1,106 @@
+
+######################################################################
+#  OVARIAN-CANCER TF-BIOMARKER DISCOVERY  —  FULL PIPELINE
+######################################################################
+#  Compute device: GPU (NVIDIA GeForce RTX 4060 Laptop GPU)
+#  GPU-accelerated stages: CTGAN, GRN (XGBoost), DNN classifier
+######################################################################
+
+======================================================================
+STAGE 1 : DATA IMPORT & PREPROCESSING
+======================================================================
+Data source        : REAL GSE9891 (NCBI GEO, GPL570)
+Raw matrix shape   : 285 samples x 20562 genes
+Class distribution : {'Malignant': 267, 'LMP': 18}
+Saved -> expression.csv, labels.csv, meta.json
+======================================================================
+STAGE 2 : FEATURE SELECTION
+======================================================================
+After variance filter : 2816 genes (1422 TFs retained)
+Selected genes        : 500 (231 TFs)
+Saved -> expression_selected.csv, feature_scores.csv
+======================================================================
+STAGE 3 : CTGAN SYNTHETIC DATA GENERATION
+======================================================================
+Real minority (LMP) samples : 18
+Generator used : CTGAN [GPU]
+KS-test: 16.4% of features statistically indistinguishable (p>0.05) from real LMP
+Balanced dataset : {'LMP': 268, 'Malignant': 267}
+Saved -> expression_balanced.csv, labels_balanced.csv, ctgan_ks_report.csv
+======================================================================
+STAGE 4 : GENE REGULATORY NETWORK (GRN) RECONSTRUCTION
+======================================================================
+Candidate TF regulators : 231
+Target genes            : 342
+Inference backend       : XGBoost-RF [GPU]
+Edge-scoring methods    : tree, correlation, mutual_info, elasticnet  (consensus)
+Inferred edges (total)  : 78771
+Network kept (top edges): 300 edges, 155 nodes
+Saved -> grn_edges.csv, grn_graph.graphml
+======================================================================
+STAGE 4b : TRRUST v2 EDGE VALIDATION
+======================================================================
+TRRUST interactions loaded : 9396
+Predicted edges checked    : 300
+Edges whose TF is in TRRUST: 171 (checkable)
+Edges confirmed by TRRUST  : 1
+Validation precision       : 0.6% of checkable edges
+Saved -> trrust_validation.csv
+======================================================================
+STAGE 5 : TF BIOMARKER RANKING
+======================================================================
+Ranked 52 transcription factors.
+Top biomarkers: MZF1, TFDP2, YBX1, MYBL2, SATB1, FOXP1, ZNF367, ZNF516, MAFB, FOXM1, ZNF214, CENPA, ZNF474, STAT1, FOXN2, MAFF, FOXL2, ZNF688, ZNF226, ZNF83
+Saved -> tf_biomarker_ranking.csv
+======================================================================
+STAGE 6 : AUTOMATED PUBMED VALIDATION
+======================================================================
+  MZF1         hits=2      status=ok
+  TFDP2        hits=1      status=ok
+  YBX1         hits=22     status=ok
+  MYBL2        hits=13     status=ok
+  SATB1        hits=6      status=ok
+  FOXP1        hits=19     status=ok
+  ZNF367       hits=0      status=ok
+  ZNF516       hits=0      status=ok
+  MAFB         hits=3      status=ok
+  FOXM1        hits=112    status=ok
+Literature-supported TFs: 8/10
+Saved -> pubmed_validation.csv
+======================================================================
+STAGE 7 : CLASSIFICATION & MODEL EVALUATION
+======================================================================
+  Deep Neural Network (PyTorch, CUDA) acc=0.9552 cv=0.9626 auc=1.0000
+  Random Forest              acc=1.0000 cv=0.9944 auc=1.0000
+  Logistic Regression        acc=1.0000 cv=0.9963 auc=1.0000
+
+Best model: Logistic Regression  (CV accuracy = 0.9963)
+Target > 95% accuracy: PASSED
+Saved -> classification_metrics.csv, classification_report_best.txt, best_classifier.pkl
+
+======================================================================
+GENERATING FIGURES
+======================================================================
+  figure -> 01_class_distribution.png
+  figure -> 02_feature_importance.png
+  figure -> 03_pca_samples.png
+  figure -> 04_ctgan_quality.png
+  figure -> 05_gene_regulatory_network.png
+  figure -> 06_tf_biomarker_ranking.png
+  figure -> 07_pubmed_validation.png
+  figure -> 12_trrust_validation.png
+  figure -> 08_confusion_matrix.png
+  figure -> 09_roc_curves.png
+  figure -> 10_model_comparison.png
+  figure -> 11_biomarker_heatmap.png
+
+######################################################################
+#  PIPELINE COMPLETE
+######################################################################
+Data source        : REAL GSE9891 (NCBI GEO, GPL570)
+Best model         : Logistic Regression
+Best CV accuracy   : 99.63%  (target 95% -> MET)
+Runtime            : 1373.3 s
+Results summary    : results/results_summary.json
+Saved Word report  -> C:\Users\user\Desktop\DEEP LEARNING APPROACH FORTRANSCRIPTION-FACTOR BASED OVARIAN CANCERBIOMARKER DISCOVERY\OvarianCancer_TF_Biomarker_Pipeline\reports\Project_Implementation_Report.docx
+Saved PDF report   -> C:\Users\user\Desktop\DEEP LEARNING APPROACH FORTRANSCRIPTION-FACTOR BASED OVARIAN CANCERBIOMARKER DISCOVERY\OvarianCancer_TF_Biomarker_Pipeline\reports\Project_Implementation_Report.pdf

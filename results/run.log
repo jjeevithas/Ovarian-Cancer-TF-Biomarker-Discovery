@@ -1,0 +1,89 @@
+
+######################################################################
+#  OVARIAN-CANCER TF-BIOMARKER DISCOVERY  —  FULL PIPELINE
+######################################################################
+
+======================================================================
+STAGE 1 : DATA IMPORT & PREPROCESSING
+======================================================================
+Data source        : REAL GSE9891 (NCBI GEO, GPL570)
+Raw matrix shape   : 285 samples x 20562 genes
+Class distribution : {'Malignant': 267, 'LMP': 18}
+Saved -> expression.csv, labels.csv, meta.json
+======================================================================
+STAGE 2 : FEATURE SELECTION
+======================================================================
+After variance filter : 2816 genes (1422 TFs retained)
+Selected genes        : 500 (231 TFs)
+Saved -> expression_selected.csv, feature_scores.csv
+======================================================================
+STAGE 3 : CTGAN SYNTHETIC DATA GENERATION
+======================================================================
+Real minority (LMP) samples : 18
+Generator used : CTGAN
+KS-test: 19.0% of features statistically indistinguishable (p>0.05) from real LMP
+Balanced dataset : {'LMP': 268, 'Malignant': 267}
+Saved -> expression_balanced.csv, labels_balanced.csv, ctgan_ks_report.csv
+======================================================================
+STAGE 4 : GENE REGULATORY NETWORK (GRN) RECONSTRUCTION
+======================================================================
+Candidate TF regulators : 231
+Target genes            : 200
+Inferred edges (total)  : 46118
+Network kept (top edges): 300 edges, 190 nodes
+Saved -> grn_edges.csv, grn_graph.graphml
+======================================================================
+STAGE 5 : TF BIOMARKER RANKING
+======================================================================
+Ranked 33 transcription factors.
+Top biomarkers: FOXM1, ZBTB7A, ZNF277, L3MBTL3, CENPA, ZNF214, STAT1, PKNOX2, ZNF474, HES2, TFDP2, MXD1, PGR, TET2, ZNF281, ZNF506, ZNF662, STAT5B, FOXJ1, MAFB
+Saved -> tf_biomarker_ranking.csv
+======================================================================
+STAGE 6 : AUTOMATED PUBMED VALIDATION
+======================================================================
+  FOXM1        hits=111    status=ok
+  ZBTB7A       hits=3      status=ok
+  ZNF277       hits=1      status=ok
+  L3MBTL3      hits=2      status=ok
+  CENPA        hits=8      status=ok
+  ZNF214       hits=0      status=ok
+  STAT1        hits=98     status=ok
+  PKNOX2       hits=1      status=ok
+  ZNF474       hits=0      status=ok
+  HES2         hits=2      status=ok
+Literature-supported TFs: 8/10
+Saved -> pubmed_validation.csv
+======================================================================
+STAGE 7 : CLASSIFICATION & MODEL EVALUATION
+======================================================================
+  Deep Neural Network (MLP)  acc=0.9925 cv=0.9888 auc=1.0000
+  Random Forest              acc=0.9925 cv=0.9925 auc=1.0000
+  Logistic Regression        acc=1.0000 cv=0.9944 auc=1.0000
+
+Best model: Logistic Regression  (CV accuracy = 0.9944)
+Target > 95% accuracy: PASSED
+Saved -> classification_metrics.csv, classification_report_best.txt, best_classifier.pkl
+
+======================================================================
+GENERATING FIGURES
+======================================================================
+  figure -> 01_class_distribution.png
+  figure -> 02_feature_importance.png
+  figure -> 03_pca_samples.png
+  figure -> 04_ctgan_quality.png
+  figure -> 05_gene_regulatory_network.png
+  figure -> 06_tf_biomarker_ranking.png
+  figure -> 07_pubmed_validation.png
+  figure -> 08_confusion_matrix.png
+  figure -> 09_roc_curves.png
+  figure -> 10_model_comparison.png
+  figure -> 11_biomarker_heatmap.png
+
+######################################################################
+#  PIPELINE COMPLETE
+######################################################################
+Data source        : REAL GSE9891 (NCBI GEO, GPL570)
+Best model         : Logistic Regression
+Best CV accuracy   : 99.44%  (target 95% -> MET)
+Runtime            : 649.4 s
+Results summary    : results/results_summary.json

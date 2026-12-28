@@ -1,0 +1,1405 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d0" for="node" attr.name="is_TF" attr.type="boolean"/>
+<graph edgedefault="directed"><node id="CENPA">
+  <data key="d0">True</data>
+</node>
+<node id="KIF18B">
+  <data key="d0">False</data>
+</node>
+<node id="MCM10">
+  <data key="d0">False</data>
+</node>
+<node id="MELK">
+  <data key="d0">False</data>
+</node>
+<node id="E2F8">
+  <data key="d0">True</data>
+</node>
+<node id="MYBL2">
+  <data key="d0">True</data>
+</node>
+<node id="PEG3">
+  <data key="d0">True</data>
+</node>
+<node id="DLK1">
+  <data key="d0">False</data>
+</node>
+<node id="PCNA">
+  <data key="d0">False</data>
+</node>
+<node id="RAD51AP1">
+  <data key="d0">False</data>
+</node>
+<node id="SPC25">
+  <data key="d0">False</data>
+</node>
+<node id="STAT1">
+  <data key="d0">True</data>
+</node>
+<node id="IRF7">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF516">
+  <data key="d0">True</data>
+</node>
+<node id="PGR">
+  <data key="d0">True</data>
+</node>
+<node id="GSN">
+  <data key="d0">False</data>
+</node>
+<node id="YBX1">
+  <data key="d0">True</data>
+</node>
+<node id="GPBP1L1">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF93">
+  <data key="d0">True</data>
+</node>
+<node id="FOXM1">
+  <data key="d0">True</data>
+</node>
+<node id="TCF21">
+  <data key="d0">True</data>
+</node>
+<node id="HLF">
+  <data key="d0">True</data>
+</node>
+<node id="LOC101928817">
+  <data key="d0">False</data>
+</node>
+<node id="H2AFZ">
+  <data key="d0">False</data>
+</node>
+<node id="ZNF682">
+  <data key="d0">True</data>
+</node>
+<node id="IGBP1">
+  <data key="d0">False</data>
+</node>
+<node id="MRPL47">
+  <data key="d0">False</data>
+</node>
+<node id="E2F1">
+  <data key="d0">True</data>
+</node>
+<node id="TFDP2">
+  <data key="d0">True</data>
+</node>
+<node id="MYNN">
+  <data key="d0">True</data>
+</node>
+<node id="CHCHD3">
+  <data key="d0">True</data>
+</node>
+<node id="ZBTB7A">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF492">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF257">
+  <data key="d0">True</data>
+</node>
+<node id="SNRPC">
+  <data key="d0">False</data>
+</node>
+<node id="E2F3">
+  <data key="d0">True</data>
+</node>
+<node id="POLD1">
+  <data key="d0">False</data>
+</node>
+<node id="ERMAP">
+  <data key="d0">False</data>
+</node>
+<node id="GBP1P1">
+  <data key="d0">False</data>
+</node>
+<node id="PREB">
+  <data key="d0">True</data>
+</node>
+<node id="TPMT">
+  <data key="d0">False</data>
+</node>
+<node id="SSR3">
+  <data key="d0">False</data>
+</node>
+<node id="CASD1">
+  <data key="d0">False</data>
+</node>
+<node id="TFEC">
+  <data key="d0">True</data>
+</node>
+<node id="MAFB">
+  <data key="d0">True</data>
+</node>
+<node id="PYROXD2">
+  <data key="d0">False</data>
+</node>
+<node id="ANXA1">
+  <data key="d0">False</data>
+</node>
+<node id="GLRB">
+  <data key="d0">False</data>
+</node>
+<node id="SPATA33">
+  <data key="d0">False</data>
+</node>
+<node id="CAD">
+  <data key="d0">False</data>
+</node>
+<node id="CCDC74A">
+  <data key="d0">False</data>
+</node>
+<node id="HSF1">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF250">
+  <data key="d0">True</data>
+</node>
+<node id="TSNAXIP1">
+  <data key="d0">False</data>
+</node>
+<node id="VEZF1">
+  <data key="d0">True</data>
+</node>
+<node id="BNIP3L">
+  <data key="d0">False</data>
+</node>
+<node id="SLC27A6">
+  <data key="d0">False</data>
+</node>
+<node id="LOC286367">
+  <data key="d0">False</data>
+</node>
+<node id="SRSF6">
+  <data key="d0">False</data>
+</node>
+<node id="ZNF623">
+  <data key="d0">True</data>
+</node>
+<node id="FYTTD1">
+  <data key="d0">False</data>
+</node>
+<node id="CCDC135">
+  <data key="d0">False</data>
+</node>
+<node id="TMEM180">
+  <data key="d0">False</data>
+</node>
+<node id="ZNF572">
+  <data key="d0">True</data>
+</node>
+<node id="SORL1">
+  <data key="d0">False</data>
+</node>
+<node id="GIPR">
+  <data key="d0">False</data>
+</node>
+<node id="C20orf195">
+  <data key="d0">False</data>
+</node>
+<node id="SNORD114-3">
+  <data key="d0">False</data>
+</node>
+<node id="ZSWIM5">
+  <data key="d0">False</data>
+</node>
+<node id="SELT">
+  <data key="d0">False</data>
+</node>
+<node id="EFCAB6">
+  <data key="d0">False</data>
+</node>
+<node id="DNAH6">
+  <data key="d0">False</data>
+</node>
+<node id="NR2F2">
+  <data key="d0">True</data>
+</node>
+<node id="LY75">
+  <data key="d0">False</data>
+</node>
+<node id="FOXJ1">
+  <data key="d0">True</data>
+</node>
+<node id="NACC2">
+  <data key="d0">True</data>
+</node>
+<node id="ETV5">
+  <data key="d0">True</data>
+</node>
+<node id="SATB1">
+  <data key="d0">True</data>
+</node>
+<node id="CCDC148">
+  <data key="d0">False</data>
+</node>
+<node id="TCEB1">
+  <data key="d0">False</data>
+</node>
+<node id="ZNF474">
+  <data key="d0">True</data>
+</node>
+<node id="MINOS1P1">
+  <data key="d0">False</data>
+</node>
+<node id="TMEM39A">
+  <data key="d0">False</data>
+</node>
+<node id="NDUFA11">
+  <data key="d0">False</data>
+</node>
+<node id="E2F2">
+  <data key="d0">True</data>
+</node>
+<node id="ZBTB9">
+  <data key="d0">True</data>
+</node>
+<node id="ZC2HC1C">
+  <data key="d0">False</data>
+</node>
+<node id="DRAP1">
+  <data key="d0">True</data>
+</node>
+<node id="SERPINH1">
+  <data key="d0">False</data>
+</node>
+<node id="FLVCR2">
+  <data key="d0">False</data>
+</node>
+<node id="SH2D2A">
+  <data key="d0">False</data>
+</node>
+<node id="SLC2A4RG">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF117">
+  <data key="d0">True</data>
+</node>
+<node id="TMEM38A">
+  <data key="d0">False</data>
+</node>
+<node id="ALG3">
+  <data key="d0">False</data>
+</node>
+<node id="PITPNA">
+  <data key="d0">False</data>
+</node>
+<node id="INCENP">
+  <data key="d0">False</data>
+</node>
+<node id="HOXB6">
+  <data key="d0">True</data>
+</node>
+<node id="HOXB4">
+  <data key="d0">True</data>
+</node>
+<node id="THAP2">
+  <data key="d0">True</data>
+</node>
+<node id="WIZ">
+  <data key="d0">True</data>
+</node>
+<node id="RARG">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF214">
+  <data key="d0">True</data>
+</node>
+<node id="NFIC">
+  <data key="d0">True</data>
+</node>
+<node id="SATB2">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF585A">
+  <data key="d0">True</data>
+</node>
+<node id="HOXA5">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF23">
+  <data key="d0">True</data>
+</node>
+<node id="ZFP90">
+  <data key="d0">True</data>
+</node>
+<node id="ETV7">
+  <data key="d0">True</data>
+</node>
+<node id="ETV3">
+  <data key="d0">True</data>
+</node>
+<node id="POGK">
+  <data key="d0">True</data>
+</node>
+<node id="RARB">
+  <data key="d0">True</data>
+</node>
+<node id="L3MBTL3">
+  <data key="d0">True</data>
+</node>
+<node id="AGPAT4">
+  <data key="d0">False</data>
+</node>
+<node id="FOXP1">
+  <data key="d0">True</data>
+</node>
+<node id="GDA">
+  <data key="d0">False</data>
+</node>
+<node id="TP53RK">
+  <data key="d0">False</data>
+</node>
+<node id="EIF1AD">
+  <data key="d0">False</data>
+</node>
+<node id="MAGOH2">
+  <data key="d0">False</data>
+</node>
+<node id="TOPBP1">
+  <data key="d0">False</data>
+</node>
+<node id="HES2">
+  <data key="d0">True</data>
+</node>
+<node id="BRD1">
+  <data key="d0">False</data>
+</node>
+<node id="AKNA">
+  <data key="d0">True</data>
+</node>
+<node id="FOXL2">
+  <data key="d0">True</data>
+</node>
+<node id="MT1G">
+  <data key="d0">False</data>
+</node>
+<node id="ZNF581">
+  <data key="d0">True</data>
+</node>
+<node id="ATF5">
+  <data key="d0">True</data>
+</node>
+<node id="DZIP1">
+  <data key="d0">True</data>
+</node>
+<node id="BTBD19">
+  <data key="d0">False</data>
+</node>
+<node id="ZNF471">
+  <data key="d0">True</data>
+</node>
+<node id="RP4-595K12.1">
+  <data key="d0">False</data>
+</node>
+<node id="CBX2">
+  <data key="d0">True</data>
+</node>
+<node id="CLCN1">
+  <data key="d0">False</data>
+</node>
+<node id="ARNT2">
+  <data key="d0">True</data>
+</node>
+<node id="FBXL21">
+  <data key="d0">False</data>
+</node>
+<node id="CEBPA">
+  <data key="d0">True</data>
+</node>
+<node id="BCL6B">
+  <data key="d0">True</data>
+</node>
+<node id="HES1">
+  <data key="d0">True</data>
+</node>
+<node id="FAM166B">
+  <data key="d0">False</data>
+</node>
+<node id="CST1">
+  <data key="d0">False</data>
+</node>
+<node id="MARCH10">
+  <data key="d0">False</data>
+</node>
+<node id="MZF1">
+  <data key="d0">True</data>
+</node>
+<node id="GLIS3">
+  <data key="d0">True</data>
+</node>
+<node id="COPA">
+  <data key="d0">False</data>
+</node>
+<node id="MXD1">
+  <data key="d0">True</data>
+</node>
+<node id="C6orf141">
+  <data key="d0">False</data>
+</node>
+<node id="FOXF1">
+  <data key="d0">True</data>
+</node>
+<node id="MSC">
+  <data key="d0">True</data>
+</node>
+<node id="MAN2B1">
+  <data key="d0">False</data>
+</node>
+<node id="EFHC2">
+  <data key="d0">False</data>
+</node>
+<node id="JDP2">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF675">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF281">
+  <data key="d0">True</data>
+</node>
+<node id="REEP6">
+  <data key="d0">False</data>
+</node>
+<node id="ZBED5">
+  <data key="d0">True</data>
+</node>
+<node id="TEAD1">
+  <data key="d0">True</data>
+</node>
+<node id="NR2C1">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF142">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF34">
+  <data key="d0">True</data>
+</node>
+<node id="PACSIN1">
+  <data key="d0">False</data>
+</node>
+<node id="CST6">
+  <data key="d0">False</data>
+</node>
+<node id="MTERF3">
+  <data key="d0">True</data>
+</node>
+<node id="ZNF706">
+  <data key="d0">True</data>
+</node>
+<node id="ZKSCAN1">
+  <data key="d0">True</data>
+</node>
+<node id="SOX9">
+  <data key="d0">True</data>
+</node>
+<node id="CYP3A5">
+  <data key="d0">False</data>
+</node>
+<edge source="CENPA" target="KIF18B">
+  <data key="d1">0.8008487126319564</data>
+</edge>
+<edge source="CENPA" target="MCM10">
+  <data key="d1">0.7869364531909148</data>
+</edge>
+<edge source="CENPA" target="MELK">
+  <data key="d1">0.775513257356062</data>
+</edge>
+<edge source="CENPA" target="E2F8">
+  <data key="d1">0.7736851115261583</data>
+</edge>
+<edge source="CENPA" target="MYBL2">
+  <data key="d1">0.7147926408929667</data>
+</edge>
+<edge source="CENPA" target="PCNA">
+  <data key="d1">0.6968348707243529</data>
+</edge>
+<edge source="CENPA" target="RAD51AP1">
+  <data key="d1">0.674442301288707</data>
+</edge>
+<edge source="CENPA" target="SPC25">
+  <data key="d1">0.6684743305315419</data>
+</edge>
+<edge source="CENPA" target="GSN">
+  <data key="d1">0.6443785439596182</data>
+</edge>
+<edge source="CENPA" target="ZNF93">
+  <data key="d1">0.6244711302939377</data>
+</edge>
+<edge source="CENPA" target="HLF">
+  <data key="d1">0.6118924759664015</data>
+</edge>
+<edge source="CENPA" target="FOXM1">
+  <data key="d1">0.6064643529913039</data>
+</edge>
+<edge source="CENPA" target="LOC101928817">
+  <data key="d1">0.6028295825499294</data>
+</edge>
+<edge source="CENPA" target="H2AFZ">
+  <data key="d1">0.6018213836258475</data>
+</edge>
+<edge source="CENPA" target="IGBP1">
+  <data key="d1">0.5941235056391188</data>
+</edge>
+<edge source="CENPA" target="MRPL47">
+  <data key="d1">0.5930298871990328</data>
+</edge>
+<edge source="CENPA" target="E2F1">
+  <data key="d1">0.5698487608947277</data>
+</edge>
+<edge source="CENPA" target="TFDP2">
+  <data key="d1">0.5642275737399399</data>
+</edge>
+<edge source="CENPA" target="CHCHD3">
+  <data key="d1">0.5580010467194239</data>
+</edge>
+<edge source="CENPA" target="MYNN">
+  <data key="d1">0.5495514758310672</data>
+</edge>
+<edge source="CENPA" target="ZBTB7A">
+  <data key="d1">0.5476607449573938</data>
+</edge>
+<edge source="CENPA" target="SNRPC">
+  <data key="d1">0.5408913318375845</data>
+</edge>
+<edge source="CENPA" target="E2F3">
+  <data key="d1">0.531889953958293</data>
+</edge>
+<edge source="CENPA" target="POLD1">
+  <data key="d1">0.526100835138659</data>
+</edge>
+<edge source="CENPA" target="ERMAP">
+  <data key="d1">0.5235497603654174</data>
+</edge>
+<edge source="CENPA" target="PREB">
+  <data key="d1">0.5121611515024327</data>
+</edge>
+<edge source="CENPA" target="TPMT">
+  <data key="d1">0.5080295104800694</data>
+</edge>
+<edge source="CENPA" target="CASD1">
+  <data key="d1">0.5046196438853036</data>
+</edge>
+<edge source="CENPA" target="PYROXD2">
+  <data key="d1">0.5034619789124045</data>
+</edge>
+<edge source="CENPA" target="TSNAXIP1">
+  <data key="d1">0.4833178798989296</data>
+</edge>
+<edge source="CENPA" target="VEZF1">
+  <data key="d1">0.4807314926984157</data>
+</edge>
+<edge source="CENPA" target="BNIP3L">
+  <data key="d1">0.4785116446236225</data>
+</edge>
+<edge source="CENPA" target="SLC27A6">
+  <data key="d1">0.4762271021208667</data>
+</edge>
+<edge source="CENPA" target="SRSF6">
+  <data key="d1">0.4759969630474651</data>
+</edge>
+<edge source="CENPA" target="FYTTD1">
+  <data key="d1">0.4703570018951053</data>
+</edge>
+<edge source="CENPA" target="CCDC135">
+  <data key="d1">0.46627743739544025</data>
+</edge>
+<edge source="CENPA" target="TMEM180">
+  <data key="d1">0.46544885305321</data>
+</edge>
+<edge source="CENPA" target="ZNF572">
+  <data key="d1">0.4645197623648787</data>
+</edge>
+<edge source="CENPA" target="SORL1">
+  <data key="d1">0.4639246884257321</data>
+</edge>
+<edge source="CENPA" target="GIPR">
+  <data key="d1">0.46371515565382415</data>
+</edge>
+<edge source="CENPA" target="EFCAB6">
+  <data key="d1">0.4539428323941649</data>
+</edge>
+<edge source="CENPA" target="DNAH6">
+  <data key="d1">0.4533331571295769</data>
+</edge>
+<edge source="CENPA" target="NACC2">
+  <data key="d1">0.4484960116439085</data>
+</edge>
+<edge source="CENPA" target="SATB1">
+  <data key="d1">0.447195744730997</data>
+</edge>
+<edge source="CENPA" target="TCEB1">
+  <data key="d1">0.4447169955686682</data>
+</edge>
+<edge source="CENPA" target="CAD">
+  <data key="d1">0.44120632157755</data>
+</edge>
+<edge source="CENPA" target="MINOS1P1">
+  <data key="d1">0.44018321058008836</data>
+</edge>
+<edge source="CENPA" target="NDUFA11">
+  <data key="d1">0.43816964212778875</data>
+</edge>
+<edge source="CENPA" target="ZC2HC1C">
+  <data key="d1">0.43587629088211666</data>
+</edge>
+<edge source="CENPA" target="DRAP1">
+  <data key="d1">0.4335787664634031</data>
+</edge>
+<edge source="CENPA" target="SERPINH1">
+  <data key="d1">0.43153842350516153</data>
+</edge>
+<edge source="CENPA" target="SH2D2A">
+  <data key="d1">0.4295300374828711</data>
+</edge>
+<edge source="CENPA" target="TMEM38A">
+  <data key="d1">0.42677942740509944</data>
+</edge>
+<edge source="CENPA" target="INCENP">
+  <data key="d1">0.422637283009036</data>
+</edge>
+<edge source="CENPA" target="THAP2">
+  <data key="d1">0.419682152033955</data>
+</edge>
+<edge source="CENPA" target="STAT1">
+  <data key="d1">0.41436743900257894</data>
+</edge>
+<edge source="CENPA" target="LY75">
+  <data key="d1">0.4072097282967972</data>
+</edge>
+<edge source="CENPA" target="ALG3">
+  <data key="d1">0.4068936552491169</data>
+</edge>
+<edge source="CENPA" target="TP53RK">
+  <data key="d1">0.4036751831604478</data>
+</edge>
+<edge source="CENPA" target="MAGOH2">
+  <data key="d1">0.40103164606318054</data>
+</edge>
+<edge source="CENPA" target="HES2">
+  <data key="d1">0.3986562803797374</data>
+</edge>
+<edge source="CENPA" target="YBX1">
+  <data key="d1">0.3971794642728312</data>
+</edge>
+<edge source="CENPA" target="MT1G">
+  <data key="d1">0.39662991648529405</data>
+</edge>
+<edge source="CENPA" target="ZNF581">
+  <data key="d1">0.39625381799848414</data>
+</edge>
+<edge source="CENPA" target="ATF5">
+  <data key="d1">0.39454494127056516</data>
+</edge>
+<edge source="CENPA" target="RP4-595K12.1">
+  <data key="d1">0.3926766943256945</data>
+</edge>
+<edge source="CENPA" target="CBX2">
+  <data key="d1">0.3924012050444042</data>
+</edge>
+<edge source="CENPA" target="FBXL21">
+  <data key="d1">0.38116511468727154</data>
+</edge>
+<edge source="CENPA" target="MXD1">
+  <data key="d1">0.3796803223758085</data>
+</edge>
+<edge source="CENPA" target="ZNF471">
+  <data key="d1">0.37965808513995053</data>
+</edge>
+<edge source="CENPA" target="ZNF281">
+  <data key="d1">0.37680832693425576</data>
+</edge>
+<edge source="CENPA" target="REEP6">
+  <data key="d1">0.375599743034344</data>
+</edge>
+<edge source="CENPA" target="ZNF142">
+  <data key="d1">0.37479919625852015</data>
+</edge>
+<edge source="CENPA" target="PACSIN1">
+  <data key="d1">0.37475164775629405</data>
+</edge>
+<edge source="CENPA" target="SOX9">
+  <data key="d1">0.3732854389690461</data>
+</edge>
+<edge source="CENPA" target="CYP3A5">
+  <data key="d1">0.3726826215362779</data>
+</edge>
+<edge source="E2F8" target="MELK">
+  <data key="d1">0.589617816039672</data>
+</edge>
+<edge source="E2F8" target="SPC25">
+  <data key="d1">0.5698347472409386</data>
+</edge>
+<edge source="E2F8" target="CENPA">
+  <data key="d1">0.5390338468163228</data>
+</edge>
+<edge source="E2F8" target="MCM10">
+  <data key="d1">0.4910671147135352</data>
+</edge>
+<edge source="E2F8" target="KIF18B">
+  <data key="d1">0.48255223601123515</data>
+</edge>
+<edge source="E2F8" target="MYBL2">
+  <data key="d1">0.47538820504601187</data>
+</edge>
+<edge source="E2F8" target="MRPL47">
+  <data key="d1">0.43895608648834195</data>
+</edge>
+<edge source="E2F8" target="CHCHD3">
+  <data key="d1">0.4351167676717139</data>
+</edge>
+<edge source="E2F8" target="PCNA">
+  <data key="d1">0.428255295631908</data>
+</edge>
+<edge source="E2F8" target="CCDC135">
+  <data key="d1">0.414809724364354</data>
+</edge>
+<edge source="E2F8" target="E2F1">
+  <data key="d1">0.40903902638883033</data>
+</edge>
+<edge source="E2F8" target="TOPBP1">
+  <data key="d1">0.40022175031310503</data>
+</edge>
+<edge source="E2F8" target="IGBP1">
+  <data key="d1">0.39980982409927235</data>
+</edge>
+<edge source="E2F8" target="HLF">
+  <data key="d1">0.39558657356446</data>
+</edge>
+<edge source="E2F8" target="H2AFZ">
+  <data key="d1">0.393377945704937</data>
+</edge>
+<edge source="E2F8" target="ERMAP">
+  <data key="d1">0.3853113812744676</data>
+</edge>
+<edge source="E2F8" target="MARCH10">
+  <data key="d1">0.3845569172374456</data>
+</edge>
+<edge source="E2F8" target="FOXM1">
+  <data key="d1">0.38014535342908234</data>
+</edge>
+<edge source="E2F8" target="TMEM180">
+  <data key="d1">0.3800589266847859</data>
+</edge>
+<edge source="E2F8" target="DLK1">
+  <data key="d1">0.37952680761846214</data>
+</edge>
+<edge source="E2F8" target="ALG3">
+  <data key="d1">0.37860826515641366</data>
+</edge>
+<edge source="E2F8" target="RAD51AP1">
+  <data key="d1">0.3777137455472903</data>
+</edge>
+<edge source="E2F8" target="MYNN">
+  <data key="d1">0.3772206384454818</data>
+</edge>
+<edge source="E2F8" target="SH2D2A">
+  <data key="d1">0.37671716235770875</data>
+</edge>
+<edge source="E2F8" target="RARB">
+  <data key="d1">0.3756411253887716</data>
+</edge>
+<edge source="E2F8" target="LOC101928817">
+  <data key="d1">0.3729340179130586</data>
+</edge>
+<edge source="E2F8" target="COPA">
+  <data key="d1">0.37189981875913464</data>
+</edge>
+<edge source="MYBL2" target="CENPA">
+  <data key="d1">0.6698452927353815</data>
+</edge>
+<edge source="MYBL2" target="FOXM1">
+  <data key="d1">0.6164571765636974</data>
+</edge>
+<edge source="MYBL2" target="SPC25">
+  <data key="d1">0.5102788789570485</data>
+</edge>
+<edge source="MYBL2" target="E2F8">
+  <data key="d1">0.48910392542242126</data>
+</edge>
+<edge source="MYBL2" target="MCM10">
+  <data key="d1">0.47802773173246665</data>
+</edge>
+<edge source="MYBL2" target="MELK">
+  <data key="d1">0.44644650948823117</data>
+</edge>
+<edge source="MYBL2" target="KIF18B">
+  <data key="d1">0.43983604608212984</data>
+</edge>
+<edge source="MYBL2" target="SLC2A4RG">
+  <data key="d1">0.42857745009562415</data>
+</edge>
+<edge source="MYBL2" target="MRPL47">
+  <data key="d1">0.4110797836359705</data>
+</edge>
+<edge source="MYBL2" target="E2F2">
+  <data key="d1">0.4065035526044375</data>
+</edge>
+<edge source="MYBL2" target="E2F1">
+  <data key="d1">0.4004063775894352</data>
+</edge>
+<edge source="MYBL2" target="H2AFZ">
+  <data key="d1">0.39993235317681625</data>
+</edge>
+<edge source="MYBL2" target="RAD51AP1">
+  <data key="d1">0.386046957282935</data>
+</edge>
+<edge source="MYBL2" target="IGBP1">
+  <data key="d1">0.37574422133938856</data>
+</edge>
+<edge source="MYBL2" target="POLD1">
+  <data key="d1">0.3735453790010717</data>
+</edge>
+<edge source="PEG3" target="DLK1">
+  <data key="d1">0.712546705479032</data>
+</edge>
+<edge source="PEG3" target="TCF21">
+  <data key="d1">0.6156694440490011</data>
+</edge>
+<edge source="PEG3" target="HLF">
+  <data key="d1">0.4912331119952373</data>
+</edge>
+<edge source="PEG3" target="NR2F2">
+  <data key="d1">0.4521772734513644</data>
+</edge>
+<edge source="PEG3" target="SNORD114-3">
+  <data key="d1">0.4469539542609575</data>
+</edge>
+<edge source="PEG3" target="HOXA5">
+  <data key="d1">0.4121333396920155</data>
+</edge>
+<edge source="PEG3" target="PGR">
+  <data key="d1">0.4009142630180761</data>
+</edge>
+<edge source="PEG3" target="FOXL2">
+  <data key="d1">0.39697312822773095</data>
+</edge>
+<edge source="PEG3" target="CCDC135">
+  <data key="d1">0.3842777382502953</data>
+</edge>
+<edge source="STAT1" target="IRF7">
+  <data key="d1">0.6653049335578157</data>
+</edge>
+<edge source="STAT1" target="GBP1P1">
+  <data key="d1">0.5126146001073977</data>
+</edge>
+<edge source="STAT1" target="TFEC">
+  <data key="d1">0.4731456855297985</data>
+</edge>
+<edge source="STAT1" target="ZNF516">
+  <data key="d1">0.41627158510272927</data>
+</edge>
+<edge source="STAT1" target="ETV7">
+  <data key="d1">0.4096215194495586</data>
+</edge>
+<edge source="STAT1" target="MT1G">
+  <data key="d1">0.3804253841934019</data>
+</edge>
+<edge source="STAT1" target="CCDC135">
+  <data key="d1">0.37201786367398215</data>
+</edge>
+<edge source="IRF7" target="STAT1">
+  <data key="d1">0.4738769706900122</data>
+</edge>
+<edge source="ZNF516" target="PGR">
+  <data key="d1">0.660175611702019</data>
+</edge>
+<edge source="ZNF516" target="GLRB">
+  <data key="d1">0.49586376247942604</data>
+</edge>
+<edge source="ZNF516" target="CCDC74A">
+  <data key="d1">0.4922835183692381</data>
+</edge>
+<edge source="ZNF516" target="GBP1P1">
+  <data key="d1">0.4822472960220058</data>
+</edge>
+<edge source="ZNF516" target="LOC286367">
+  <data key="d1">0.47611096049290696</data>
+</edge>
+<edge source="ZNF516" target="ZSWIM5">
+  <data key="d1">0.4579378967526033</data>
+</edge>
+<edge source="ZNF516" target="ETV5">
+  <data key="d1">0.4475703043694913</data>
+</edge>
+<edge source="ZNF516" target="ZNF214">
+  <data key="d1">0.4178213180139282</data>
+</edge>
+<edge source="ZNF516" target="SATB2">
+  <data key="d1">0.41410501757508195</data>
+</edge>
+<edge source="ZNF516" target="STAT1">
+  <data key="d1">0.41240154897994385</data>
+</edge>
+<edge source="ZNF516" target="CCDC148">
+  <data key="d1">0.41142325185089346</data>
+</edge>
+<edge source="ZNF516" target="L3MBTL3">
+  <data key="d1">0.40721068533577987</data>
+</edge>
+<edge source="ZNF516" target="AGPAT4">
+  <data key="d1">0.40659155488466703</data>
+</edge>
+<edge source="ZNF516" target="TSNAXIP1">
+  <data key="d1">0.39969974849459855</data>
+</edge>
+<edge source="ZNF516" target="BRD1">
+  <data key="d1">0.3981678948078221</data>
+</edge>
+<edge source="ZNF516" target="ZNF471">
+  <data key="d1">0.3932627056172803</data>
+</edge>
+<edge source="ZNF516" target="SLC27A6">
+  <data key="d1">0.3925013652867526</data>
+</edge>
+<edge source="ZNF516" target="SH2D2A">
+  <data key="d1">0.3918298655339512</data>
+</edge>
+<edge source="ZNF516" target="ARNT2">
+  <data key="d1">0.3892036250837045</data>
+</edge>
+<edge source="ZNF516" target="CST1">
+  <data key="d1">0.3853377952416047</data>
+</edge>
+<edge source="ZNF516" target="SATB1">
+  <data key="d1">0.38404178990908716</data>
+</edge>
+<edge source="ZNF516" target="GLIS3">
+  <data key="d1">0.3825328107701248</data>
+</edge>
+<edge source="ZNF516" target="MAN2B1">
+  <data key="d1">0.37761181004627664</data>
+</edge>
+<edge source="ZNF516" target="NR2C1">
+  <data key="d1">0.3752016619575361</data>
+</edge>
+<edge source="ZNF516" target="ALG3">
+  <data key="d1">0.37237056277162695</data>
+</edge>
+<edge source="PGR" target="ZNF516">
+  <data key="d1">0.4929815920057299</data>
+</edge>
+<edge source="PGR" target="CCDC148">
+  <data key="d1">0.4448384169584334</data>
+</edge>
+<edge source="PGR" target="PEG3">
+  <data key="d1">0.422535763902698</data>
+</edge>
+<edge source="PGR" target="SORL1">
+  <data key="d1">0.3934596856821806</data>
+</edge>
+<edge source="YBX1" target="GPBP1L1">
+  <data key="d1">0.6337778385524888</data>
+</edge>
+<edge source="YBX1" target="CCDC135">
+  <data key="d1">0.406537005082386</data>
+</edge>
+<edge source="YBX1" target="WIZ">
+  <data key="d1">0.38489597046146046</data>
+</edge>
+<edge source="GPBP1L1" target="YBX1">
+  <data key="d1">0.4590574631967832</data>
+</edge>
+<edge source="ZNF93" target="ZNF682">
+  <data key="d1">0.601356664057703</data>
+</edge>
+<edge source="ZNF93" target="LY75">
+  <data key="d1">0.45066091687222787</data>
+</edge>
+<edge source="ZNF93" target="ZNF117">
+  <data key="d1">0.4282988398965318</data>
+</edge>
+<edge source="ZNF93" target="CENPA">
+  <data key="d1">0.4076280140995032</data>
+</edge>
+<edge source="ZNF93" target="ZC2HC1C">
+  <data key="d1">0.40583145883885735</data>
+</edge>
+<edge source="ZNF93" target="MCM10">
+  <data key="d1">0.38668701896554303</data>
+</edge>
+<edge source="ZNF93" target="E2F3">
+  <data key="d1">0.378489359835246</data>
+</edge>
+<edge source="ZNF93" target="ZNF675">
+  <data key="d1">0.3768818558289924</data>
+</edge>
+<edge source="ZNF93" target="GSN">
+  <data key="d1">0.3748727234511672</data>
+</edge>
+<edge source="ZNF93" target="CST6">
+  <data key="d1">0.3747100117014473</data>
+</edge>
+<edge source="ZNF93" target="MRPL47">
+  <data key="d1">0.37247602917161104</data>
+</edge>
+<edge source="FOXM1" target="RAD51AP1">
+  <data key="d1">0.5838393335260148</data>
+</edge>
+<edge source="FOXM1" target="CENPA">
+  <data key="d1">0.5760573230591713</data>
+</edge>
+<edge source="FOXM1" target="MYBL2">
+  <data key="d1">0.5160442841678743</data>
+</edge>
+<edge source="FOXM1" target="KIF18B">
+  <data key="d1">0.5078239513139343</data>
+</edge>
+<edge source="FOXM1" target="SPC25">
+  <data key="d1">0.47766442970125184</data>
+</edge>
+<edge source="FOXM1" target="MELK">
+  <data key="d1">0.4674945467955886</data>
+</edge>
+<edge source="FOXM1" target="MCM10">
+  <data key="d1">0.4538193636439033</data>
+</edge>
+<edge source="FOXM1" target="E2F2">
+  <data key="d1">0.4381538881350528</data>
+</edge>
+<edge source="FOXM1" target="E2F8">
+  <data key="d1">0.39440113570826935</data>
+</edge>
+<edge source="TCF21" target="PEG3">
+  <data key="d1">0.41092555031346767</data>
+</edge>
+<edge source="HLF" target="PEG3">
+  <data key="d1">0.4798735647866354</data>
+</edge>
+<edge source="ZNF682" target="ZNF93">
+  <data key="d1">0.4420607166573736</data>
+</edge>
+<edge source="E2F1" target="MELK">
+  <data key="d1">0.43614191329829355</data>
+</edge>
+<edge source="E2F1" target="MRPL47">
+  <data key="d1">0.40739755576978864</data>
+</edge>
+<edge source="E2F1" target="GSN">
+  <data key="d1">0.40250436400675166</data>
+</edge>
+<edge source="E2F1" target="CASD1">
+  <data key="d1">0.39758738775694147</data>
+</edge>
+<edge source="E2F1" target="E2F8">
+  <data key="d1">0.3966428934828121</data>
+</edge>
+<edge source="E2F1" target="TMEM180">
+  <data key="d1">0.392196191282888</data>
+</edge>
+<edge source="E2F1" target="MYBL2">
+  <data key="d1">0.37858975597905115</data>
+</edge>
+<edge source="E2F1" target="CENPA">
+  <data key="d1">0.3760738634796397</data>
+</edge>
+<edge source="TFDP2" target="MRPL47">
+  <data key="d1">0.4248685958522727</data>
+</edge>
+<edge source="TFDP2" target="ZNF585A">
+  <data key="d1">0.41276140738593653</data>
+</edge>
+<edge source="TFDP2" target="SSR3">
+  <data key="d1">0.40871270326176756</data>
+</edge>
+<edge source="TFDP2" target="SPC25">
+  <data key="d1">0.3836085401295757</data>
+</edge>
+<edge source="TFDP2" target="MCM10">
+  <data key="d1">0.3785610858861951</data>
+</edge>
+<edge source="TFDP2" target="MYNN">
+  <data key="d1">0.3736726532307605</data>
+</edge>
+<edge source="TFDP2" target="CENPA">
+  <data key="d1">0.37305607915798566</data>
+</edge>
+<edge source="TFDP2" target="ZNF581">
+  <data key="d1">0.37204917138375454</data>
+</edge>
+<edge source="MYNN" target="MRPL47">
+  <data key="d1">0.5635690024753478</data>
+</edge>
+<edge source="MYNN" target="SSR3">
+  <data key="d1">0.5069434816973399</data>
+</edge>
+<edge source="MYNN" target="SPATA33">
+  <data key="d1">0.4936515196983187</data>
+</edge>
+<edge source="MYNN" target="HLF">
+  <data key="d1">0.48534293479163215</data>
+</edge>
+<edge source="MYNN" target="C20orf195">
+  <data key="d1">0.4611021027840303</data>
+</edge>
+<edge source="MYNN" target="SNORD114-3">
+  <data key="d1">0.45944627924008025</data>
+</edge>
+<edge source="MYNN" target="SELT">
+  <data key="d1">0.45540740943297503</data>
+</edge>
+<edge source="MYNN" target="FOXJ1">
+  <data key="d1">0.4491591580450847</data>
+</edge>
+<edge source="MYNN" target="ZNF474">
+  <data key="d1">0.4439333603805412</data>
+</edge>
+<edge source="MYNN" target="TMEM39A">
+  <data key="d1">0.43929722520815484</data>
+</edge>
+<edge source="MYNN" target="CCDC135">
+  <data key="d1">0.4284493408558608</data>
+</edge>
+<edge source="MYNN" target="ALG3">
+  <data key="d1">0.42590273586898725</data>
+</edge>
+<edge source="MYNN" target="PITPNA">
+  <data key="d1">0.4251814588190003</data>
+</edge>
+<edge source="MYNN" target="ZC2HC1C">
+  <data key="d1">0.41534394125445034</data>
+</edge>
+<edge source="MYNN" target="SLC27A6">
+  <data key="d1">0.4137765875833014</data>
+</edge>
+<edge source="MYNN" target="CHCHD3">
+  <data key="d1">0.411050321719451</data>
+</edge>
+<edge source="MYNN" target="FYTTD1">
+  <data key="d1">0.4085922228439784</data>
+</edge>
+<edge source="MYNN" target="RARB">
+  <data key="d1">0.40735476126032455</data>
+</edge>
+<edge source="MYNN" target="GDA">
+  <data key="d1">0.40417129759416376</data>
+</edge>
+<edge source="MYNN" target="CCDC74A">
+  <data key="d1">0.39854522253440355</data>
+</edge>
+<edge source="MYNN" target="SATB2">
+  <data key="d1">0.3969127413480776</data>
+</edge>
+<edge source="MYNN" target="LOC101928817">
+  <data key="d1">0.3952596590024897</data>
+</edge>
+<edge source="MYNN" target="MELK">
+  <data key="d1">0.3939661003831779</data>
+</edge>
+<edge source="MYNN" target="BTBD19">
+  <data key="d1">0.3935597833941253</data>
+</edge>
+<edge source="MYNN" target="SATB1">
+  <data key="d1">0.3900393426444364</data>
+</edge>
+<edge source="MYNN" target="FBXL21">
+  <data key="d1">0.3877984711654971</data>
+</edge>
+<edge source="MYNN" target="STAT1">
+  <data key="d1">0.3876203257380582</data>
+</edge>
+<edge source="MYNN" target="SPC25">
+  <data key="d1">0.38680229661898713</data>
+</edge>
+<edge source="MYNN" target="GSN">
+  <data key="d1">0.3806374693533368</data>
+</edge>
+<edge source="MYNN" target="ETV3">
+  <data key="d1">0.37972495573246823</data>
+</edge>
+<edge source="MYNN" target="C6orf141">
+  <data key="d1">0.37778370092496294</data>
+</edge>
+<edge source="MYNN" target="JDP2">
+  <data key="d1">0.37719063205744424</data>
+</edge>
+<edge source="MYNN" target="TFDP2">
+  <data key="d1">0.37475753825500446</data>
+</edge>
+<edge source="MYNN" target="BCL6B">
+  <data key="d1">0.37254361281308607</data>
+</edge>
+<edge source="MYNN" target="CENPA">
+  <data key="d1">0.37220921132314466</data>
+</edge>
+<edge source="CHCHD3" target="CCDC135">
+  <data key="d1">0.42563489198381627</data>
+</edge>
+<edge source="CHCHD3" target="MELK">
+  <data key="d1">0.41838805896954373</data>
+</edge>
+<edge source="CHCHD3" target="MYNN">
+  <data key="d1">0.41116646886532177</data>
+</edge>
+<edge source="CHCHD3" target="E2F8">
+  <data key="d1">0.4098897804024958</data>
+</edge>
+<edge source="CHCHD3" target="CLCN1">
+  <data key="d1">0.3922159262245728</data>
+</edge>
+<edge source="CHCHD3" target="MRPL47">
+  <data key="d1">0.38506933156279965</data>
+</edge>
+<edge source="CHCHD3" target="SNORD114-3">
+  <data key="d1">0.3825035002299608</data>
+</edge>
+<edge source="ZBTB7A" target="ANXA1">
+  <data key="d1">0.5023987118026846</data>
+</edge>
+<edge source="ZBTB7A" target="LY75">
+  <data key="d1">0.42903684250985125</data>
+</edge>
+<edge source="ZBTB7A" target="NFIC">
+  <data key="d1">0.4150896766791001</data>
+</edge>
+<edge source="ZBTB7A" target="AKNA">
+  <data key="d1">0.39744011913281097</data>
+</edge>
+<edge source="ZBTB7A" target="CCDC135">
+  <data key="d1">0.3936516873253019</data>
+</edge>
+<edge source="ZBTB7A" target="GSN">
+  <data key="d1">0.3728644007159696</data>
+</edge>
+<edge source="ZNF492" target="ZNF257">
+  <data key="d1">0.5430182838697684</data>
+</edge>
+<edge source="ZNF257" target="ZNF492">
+  <data key="d1">0.5105964051299297</data>
+</edge>
+<edge source="E2F3" target="GIPR">
+  <data key="d1">0.37459302142199974</data>
+</edge>
+<edge source="PREB" target="CAD">
+  <data key="d1">0.4925337047348874</data>
+</edge>
+<edge source="TFEC" target="MAFB">
+  <data key="d1">0.5046153741434755</data>
+</edge>
+<edge source="TFEC" target="FLVCR2">
+  <data key="d1">0.430136890638174</data>
+</edge>
+<edge source="TFEC" target="STAT1">
+  <data key="d1">0.4273592435858598</data>
+</edge>
+<edge source="TFEC" target="CEBPA">
+  <data key="d1">0.3876662684992227</data>
+</edge>
+<edge source="MAFB" target="TFEC">
+  <data key="d1">0.4633071344492478</data>
+</edge>
+<edge source="HSF1" target="ZNF250">
+  <data key="d1">0.4836263373644035</data>
+</edge>
+<edge source="HSF1" target="ZNF623">
+  <data key="d1">0.4741038654815897</data>
+</edge>
+<edge source="ZNF250" target="HSF1">
+  <data key="d1">0.4468088780727819</data>
+</edge>
+<edge source="ZNF250" target="ZNF34">
+  <data key="d1">0.37475792885328324</data>
+</edge>
+<edge source="ZNF623" target="HSF1">
+  <data key="d1">0.4125291486520059</data>
+</edge>
+<edge source="FOXJ1" target="ZC2HC1C">
+  <data key="d1">0.40716253395047475</data>
+</edge>
+<edge source="FOXJ1" target="EFHC2">
+  <data key="d1">0.3773303094973566</data>
+</edge>
+<edge source="SATB1" target="FOXP1">
+  <data key="d1">0.40496675439968366</data>
+</edge>
+<edge source="SATB1" target="MRPL47">
+  <data key="d1">0.38551345998312503</data>
+</edge>
+<edge source="SATB1" target="WIZ">
+  <data key="d1">0.38311256366750795</data>
+</edge>
+<edge source="SATB1" target="TMEM180">
+  <data key="d1">0.382883457200949</data>
+</edge>
+<edge source="SATB1" target="MCM10">
+  <data key="d1">0.3768631005355652</data>
+</edge>
+<edge source="ZNF474" target="HES2">
+  <data key="d1">0.38933789696109355</data>
+</edge>
+<edge source="ZNF474" target="ZNF214">
+  <data key="d1">0.37531615118110995</data>
+</edge>
+<edge source="ZBTB9" target="SNRPC">
+  <data key="d1">0.43799552904171435</data>
+</edge>
+<edge source="DRAP1" target="EIF1AD">
+  <data key="d1">0.4024653148843441</data>
+</edge>
+<edge source="HOXB6" target="HOXB4">
+  <data key="d1">0.42081469873949595</data>
+</edge>
+<edge source="WIZ" target="RARG">
+  <data key="d1">0.4184316856980801</data>
+</edge>
+<edge source="WIZ" target="SH2D2A">
+  <data key="d1">0.3725809382982256</data>
+</edge>
+<edge source="ZNF214" target="ZNF474">
+  <data key="d1">0.4081747062951877</data>
+</edge>
+<edge source="ZNF214" target="CCDC74A">
+  <data key="d1">0.3802986762857778</data>
+</edge>
+<edge source="ZNF23" target="ZFP90">
+  <data key="d1">0.4097160692222422</data>
+</edge>
+<edge source="ZFP90" target="ZNF23">
+  <data key="d1">0.39566659484541944</data>
+</edge>
+<edge source="ETV3" target="POGK">
+  <data key="d1">0.40846920508633927</data>
+</edge>
+<edge source="POGK" target="COPA">
+  <data key="d1">0.3819657148878928</data>
+</edge>
+<edge source="HES2" target="GIPR">
+  <data key="d1">0.39397928922594416</data>
+</edge>
+<edge source="HES2" target="ZNF474">
+  <data key="d1">0.37430204213650187</data>
+</edge>
+<edge source="ZNF581" target="CCDC135">
+  <data key="d1">0.38976545112416827</data>
+</edge>
+<edge source="DZIP1" target="CCDC135">
+  <data key="d1">0.3944781487051837</data>
+</edge>
+<edge source="BCL6B" target="HLF">
+  <data key="d1">0.3874892747507182</data>
+</edge>
+<edge source="HES1" target="FAM166B">
+  <data key="d1">0.3865553143250633</data>
+</edge>
+<edge source="MZF1" target="ZNF581">
+  <data key="d1">0.3844899120444803</data>
+</edge>
+<edge source="FOXF1" target="MSC">
+  <data key="d1">0.3777272819186158</data>
+</edge>
+<edge source="ZBED5" target="TEAD1">
+  <data key="d1">0.37528580391548566</data>
+</edge>
+<edge source="MTERF3" target="ZNF706">
+  <data key="d1">0.37430442133622077</data>
+</edge>
+<edge source="ZKSCAN1" target="CASD1">
+  <data key="d1">0.3741516268825293</data>
+</edge>
+</graph></graphml>

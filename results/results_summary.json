@@ -1,0 +1,60 @@
+{
+  "data_source": "REAL GSE9891 (NCBI GEO, GPL570)",
+  "n_samples_raw": 285,
+  "n_genes_raw": 20562,
+  "class_counts_raw": {
+    "Malignant": 267,
+    "LMP": 18
+  },
+  "n_genes_selected": 500,
+  "n_synthetic_LMP": 250,
+  "class_counts_balanced": {
+    "LMP": 268,
+    "Malignant": 267
+  },
+  "ctgan_ks_fraction_similar": 0.224,
+  "n_tf_regulators": 231,
+  "grn_consensus": true,
+  "grn_methods": [
+    "tree",
+    "correlation",
+    "mutual_info",
+    "elasticnet"
+  ],
+  "n_grn_edges_total": 80388,
+  "n_grn_edges_network": 300,
+  "trrust_available": true,
+  "trrust_edges_validated": 3,
+  "trrust_checkable_edges": 98,
+  "trrust_validation_precision": 0.030612244897959183,
+  "top_tf_biomarkers": [
+    "CENPA",
+    "MYNN",
+    "ZNF516",
+    "E2F8",
+    "HLF",
+    "STAT1",
+    "PEG3",
+    "ZNF93",
+    "PGR",
+    "ZNF474",
+    "HES2",
+    "CHCHD3",
+    "E2F1",
+    "MYBL2",
+    "ZBTB7A",
+    "ZNF214",
+    "SATB1",
+    "TFDP2",
+    "FOXJ1",
+    "ZNF581"
+  ],
+  "pubmed_supported": 8,
+  "best_model": "Logistic Regression",
+  "best_accuracy": 1.0,
+  "best_cv_accuracy": 0.994392523364486,
+  "best_roc_auc": 1.0,
+  "target_accuracy": 0.95,
+  "target_met": true,
+  "runtime_seconds": 2253.3
+}
